@@ -1,0 +1,17 @@
+*.db*
+*.sqlite*
+*.csv
+.env
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Local data and credentials
+*.db
+*.parquet
+*.xlsx
+*.zip
+.env.*
+*.pem
+*.key
+.DS_Store
